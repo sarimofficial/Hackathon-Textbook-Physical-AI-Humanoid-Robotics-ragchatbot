@@ -1,0 +1,340 @@
+/* ===============================
+   🌌 ULTRA MODERN FUTURISTIC DARK THEME — 2026 EDITION
+   Advanced Glassmorphism • Neon Cyan Glows • Particle-like Backgrounds • Intense Hover Effects
+   Inspired by 2025-2026 trends: Deep immersion, vibrant neon accents, enhanced depth
+   =============================== */
+
+:root {
+  --color-dark-bg: #050a14;              /* Ultra-deep space black-blue */
+  --color-card-bg: rgba(10, 25, 45, 0.5); /* Heavier glass transparency */
+  --color-text-primary: #e6f0ff;
+  --color-text-secondary: #a3b8e0;
+  --color-accent-a: #00ffff;             /* Pure neon cyan */
+  --color-accent-b: #00e0e0;              /* Slightly softer cyan for gradients */
+  --color-glow: rgba(0, 255, 255, 0.6);
+
+  --shadow-card: 0 12px 40px rgba(0, 0, 0, 0.7);
+  --border-glass: 1px solid rgba(0, 255, 255, 0.25);
+  --border-radius-lg: 24px;
+  --section-padding-y: 120px;
+  --section-padding-x: 28px;
+
+  --ifm-font-family-base: 'Inter', system-ui, sans-serif;
+
+  /* Navbar & Footer */
+  --ifm-navbar-background-color: rgba(5, 10, 20, 0.95);
+  --ifm-footer-background-color: #050a14;
+  --ifm-footer-color: #e6f0ff;
+}
+
+/* ===============================
+   🌍 Global Base
+   =============================== */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--color-dark-bg);
+  color: var(--color-text-primary);
+  font-family: var(--ifm-font-family-base);
+  text-align: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ===============================
+   🚀 UNIVERSAL SECTION STYLE (Futuristic Pulsing Glow)
+   =============================== */
+
+.section-padding,
+.heroBanner,
+.mission-section,
+.features-section,
+.cta-banner {
+  position: relative;
+  padding: var(--section-padding-y) var(--section-padding-x);
+  background: linear-gradient(145deg, #081222, #03080f);
+  overflow: hidden;
+}
+
+.section-padding::before,
+.heroBanner::before,
+.mission-section::before,
+.features-section::before,
+.cta-banner::before {
+  content: "";
+  position: absolute;
+  inset: -50%;
+  background: radial-gradient(circle at center, var(--color-glow) 0%, transparent 60%);
+  opacity: 0.3;
+  animation: neonPulse 18s ease-in-out infinite alternate;
+  z-index: 0;
+}
+
+@keyframes neonPulse {
+  0% { opacity: 0.3; transform: scale(1); }
+  100% { opacity: 0.6; transform: scale(1.3); }
+}
+
+.section-padding > *,
+.heroBanner > *,
+.mission-section > *,
+.features-section > *,
+.cta-banner > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Docs overrides - Keep transparent */
+.theme-doc-markdown,
+.theme-doc,
+.theme-doc-sidebar,
+.menu,
+#__docusaurus,
+.main-wrapper {
+  background-color: transparent !important;
+}
+
+.card,
+.featureCard {
+  border-radius: var(--border-radius-lg);
+}
+
+/* Footer */
+footer,
+.footer {
+  background-color: var(--color-dark-bg) !important;
+  color: var(--color-text-primary) !important;
+  border-top: 1px solid rgba(0, 255, 255, 0.3);
+}
+
+/* ===============================
+   🏷️ TITLES & TEXT (Neon Glow)
+   =============================== */
+
+.section-title,
+.heroTitle {
+  font-size: clamp(3rem, 8vw, 4.5rem);
+  font-weight: 900;
+  margin-bottom: 1.8rem;
+  letter-spacing: -1px;
+  text-shadow: 0 0 20px rgba(0, 255, 255, 0.4);
+}
+
+.heroSubtitle,
+.section-subtitle,
+.section-padding p,
+.mission-card p,
+.featureCard p {
+  max-width: 950px;
+  margin: 0 auto 3rem;
+  color: var(--color-text-secondary);
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, var(--color-accent-a), #00ffea);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 15px var(--color-glow);
+}
+
+/* ===============================
+   🧩 FEATURES GRID (Advanced Glass + Neon Border Glow)
+   =============================== */
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 3rem;
+  margin-top: 5rem;
+}
+
+.featureCard {
+  background: var(--color-card-bg);
+  border: var(--border-glass);
+  border-radius: var(--border-radius-lg);
+  padding: 3rem;
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.featureCard::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--border-radius-lg);
+  padding: 2px;
+  background: linear-gradient(45deg, transparent, var(--color-accent-a), transparent);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.featureCard:hover::before {
+  opacity: 1;
+}
+
+.featureCard:hover {
+  transform: translateY(-16px) scale(1.02);
+  box-shadow: 0 30px 60px rgba(0, 255, 255, 0.35);
+  border-color: var(--color-accent-a);
+}
+
+.featureCard h3 {
+  margin-bottom: 1.2rem;
+  color: var(--color-accent-a);
+  text-shadow: 0 0 10px var(--color-glow);
+}
+
+/* ===============================
+   🌍 MISSION SECTION
+   =============================== */
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 3rem;
+  margin-top: 5rem;
+}
+
+.mission-card {
+  background: var(--color-card-bg);
+  border: var(--border-glass);
+  border-radius: var(--border-radius-lg);
+  padding: 2.5rem;
+  backdrop-filter: blur(16px);
+  box-shadow: var(--shadow-card);
+  transition: all 0.4s ease;
+}
+
+.mission-card:hover {
+  box-shadow: 0 20px 40px rgba(0, 255, 255, 0.3);
+}
+
+.mission-icon {
+  font-size: 3.5rem;
+  color: var(--color-accent-a);
+  margin-bottom: 1.5rem;
+  filter: drop-shadow(0 0 20px var(--color-glow));
+}
+
+/* ===============================
+   DOCS LEFT ALIGN
+   =============================== */
+
+.docs-wrapper,
+.docs-wrapper .markdown,
+.theme-breadcrumbs,
+.theme-doc-sidebar-item {
+  text-align: left !important;
+  direction: ltr;
+}
+
+/* ===============================
+   ✨ BUTTONS (Intense Neon Pulse)
+   =============================== */
+
+.button {
+  display: inline-block;
+  padding: 1.2rem 3.2rem;
+  background: linear-gradient(45deg, var(--color-accent-a), var(--color-accent-b));
+  color: #000;
+  font-weight: 800;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: all 0.5s ease;
+  box-shadow: 0 0 30px var(--color-glow);
+  position: relative;
+  overflow: hidden;
+}
+
+.button::after {
+  content: "";
+  position: absolute;
+  inset: -50%;
+  background: radial-gradient(circle, rgba(255,255,255,0.5) 0%, transparent 70%);
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.button:hover::after {
+  opacity: 1;
+  animation: shine 1.5s infinite;
+}
+
+@keyframes shine {
+  0% { transform: translateX(-100%) translateY(-100%); }
+  100% { transform: translateX(100%) translateY(100%); }
+}
+
+.button:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 0 60px var(--color-glow);
+}
+
+/* ===============================
+   Footer — Futuristic
+   =============================== */
+
+.footer {
+  padding: 100px 28px;
+  text-align: center;
+  position: relative;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-accent-a), transparent);
+  box-shadow: 0 0 20px var(--color-accent-a);
+}
+
+.footer a {
+  color: var(--color-accent-a);
+  transition: all 0.4s ease;
+  position: relative;
+}
+
+.footer a:hover {
+  color: #00ffff;
+  text-shadow: 0 0 20px var(--color-glow);
+}
+
+/* ===============================
+   📱 RESPONSIVE
+   =============================== */
+
+@media (max-width: 768px) {
+  .section-padding,
+  .heroBanner,
+  .mission-section,
+  .cta-banner {
+    padding: 80px 20px;
+  }
+
+  .features-grid,
+  .mission-grid {
+    gap: 2.5rem;
+  }
+
+  .featureCard,
+  .mission-card {
+    padding: 2.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}

@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /s /b \"F:\\\\Hackathon-ai-native-book-main\")",
+      "Bash(npm install:*)",
+      "Bash(npm search:*)",
+      "Bash(npm view:*)",
+      "Bash(npm run dev:*)",
+      "Bash(npx tsc:*)",
+      "Bash(timeout 10 npm run dev:*)",
+      "Bash(timeout 10 npx tsx:*)",
+      "Bash(timeout 15 npx tsx:*)",
+      "Bash(npx dotenv -e .env npx tsx src/index.ts)",
+      "Bash(export DATABASE_URL:*)",
+      "Bash(timeout:*)",
+      "Bash(cmd /c \"cd /d F:\\\\Hackathon-ai-native-book-main\\\\auth-server && timeout 15 npm run dev\")",
+      "Bash(cmd /c \"cd /d F:\\\\Hackathon-ai-native-book-main\\\\auth-server && npx dotenv -e .env tsx src/index.ts\")",
+      "Bash(cmd /c \"cd /d F:\\\\Hackathon-ai-native-book-main\\\\auth-server && timeout 30 npx dotenv -e .env tsx src/index.ts\")",
+      "Bash(powershell -Command \"cd ''F:\\\\Hackathon-ai-native-book-main\\\\auth-server''; npx dotenv -e .env tsx src/index.ts\")",
+      "Bash(powershell -Command \"cd ''F:\\\\Hackathon-ai-native-book-main\\\\auth-server''; npx dotenv -e .env better-auth migrate\")",
+      "Bash(powershell -Command \"cd ''F:\\\\Hackathon-ai-native-book-main\\\\auth-server''; npx dotenv -e .env npx @better-auth/cli migrate\")",
+      "Bash(powershell -Command \"cd ''F:\\\\Hackathon-ai-native-book-main\\\\auth-server''; Write-Host ''y'' | npx dotenv -e .env npx @better-auth/cli migrate\")",
+      "Bash(powershell -Command \"$env:DATABASE_URL=''postgresql://neondb_owner:npg_N4FRapDnOV3A@ep-soft-night-ah19a7q5-pooler.c-3.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require''; echo ''y'' | npx @better-auth/cli migrate\")",
+      "Bash(powershell -Command \"$env:DATABASE_URL=''postgresql://neondb_owner:npg_N4FRapDnOV3A@ep-soft-night-ah19a7q5-pooler.c-3.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require''; npx pg-is-ready --timeout 5000\")",
+      "Bash(powershell -Command \"cd ''F:\\\\Hackathon-ai-native-book-main\\\\auth-server''; npx dotenv -e .env node migrate.js\")",
+      "Bash(powershell -Command \"Stop-Process -Id \\(Get-NetTCPConnection -LocalPort 4000 -ErrorAction SilentlyContinue\\).OwningProcess -ErrorAction SilentlyContinue; Start-Sleep -Seconds 1; cd ''F:\\\\Hackathon-ai-native-book-main\\\\auth-server''; npx dotenv -e .env tsx src/index.ts\")"
+    ]
+  }
+}

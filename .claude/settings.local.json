@@ -23,7 +23,14 @@
       "Bash(powershell -Command \"$env:DATABASE_URL=''postgresql://neondb_owner:npg_N4FRapDnOV3A@ep-soft-night-ah19a7q5-pooler.c-3.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require''; echo ''y'' | npx @better-auth/cli migrate\")",
       "Bash(powershell -Command \"$env:DATABASE_URL=''postgresql://neondb_owner:npg_N4FRapDnOV3A@ep-soft-night-ah19a7q5-pooler.c-3.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require''; npx pg-is-ready --timeout 5000\")",
       "Bash(powershell -Command \"cd ''F:\\\\Hackathon-ai-native-book-main\\\\auth-server''; npx dotenv -e .env node migrate.js\")",
-      "Bash(powershell -Command \"Stop-Process -Id \\(Get-NetTCPConnection -LocalPort 4000 -ErrorAction SilentlyContinue\\).OwningProcess -ErrorAction SilentlyContinue; Start-Sleep -Seconds 1; cd ''F:\\\\Hackathon-ai-native-book-main\\\\auth-server''; npx dotenv -e .env tsx src/index.ts\")"
+      "Bash(powershell -Command \"Stop-Process -Id \\(Get-NetTCPConnection -LocalPort 4000 -ErrorAction SilentlyContinue\\).OwningProcess -ErrorAction SilentlyContinue; Start-Sleep -Seconds 1; cd ''F:\\\\Hackathon-ai-native-book-main\\\\auth-server''; npx dotenv -e .env tsx src/index.ts\")",
+      "Bash(git branch:*)",
+      "Bash(git push:*)",
+      "Bash(git fetch:*)",
+      "Bash(git remote add:*)",
+      "Bash(git config:*)",
+      "Bash(git ls-remote:*)",
+      "Bash(gh auth status:*)"
     ]
   }
 }
